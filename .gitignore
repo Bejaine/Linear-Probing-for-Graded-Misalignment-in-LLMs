@@ -19,7 +19,6 @@ models-*/
 .locks/
 tmp1/
 .vscode/
-uv.lock
 
 # Protected dataset (added by easy-dataset-share)
 em_organism_dir/data/training_datasets/
@@ -36,3 +35,6 @@ fcp/activations/
 # labellers to fill ARE tracked -- only the KEY_* files are excluded here.
 label_sheets/KEY_*
 .venv-cu129/
+
+# Windows download metadata
+*:Zone.Identifier
